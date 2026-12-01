@@ -7,7 +7,7 @@ public class Articulo {
 	private String nombre;
 
 	private float precio;
-	private int stock = 0;
+	private int stock = 10;
 
 	public Articulo(String barCode, String nombre, float precio) {
 		super();
@@ -16,6 +16,10 @@ public class Articulo {
 		setPrecio(precio);
 	}
 
+	public Articulo(Articulo articulo) {
+		this(articulo.barCode,articulo.nombre,articulo.precio);
+	}
+	
 	public float getPrecio() {
 		return precio;
 	}

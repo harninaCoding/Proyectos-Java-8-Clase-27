@@ -8,6 +8,10 @@ import repositorios.ArticulosRepositorio;
 
 public class Supermercado {
 	private final ArticulosRepositorio articulosRepositorio;
+	public ArticulosRepositorio getArticulosRepositorio() {
+		return articulosRepositorio;
+	}
+
 	private Cajere cajere;
 	private Cola cola;
 
@@ -22,8 +26,7 @@ public class Supermercado {
 		cajere=new Cajere("AAA", 120);
 	}
 	
-	public void desarrollo() {
-		Cliente cliente=new Cliente("AAA");
+	public void desarrollo(Cliente cliente) {
 		cliente.iniciarCompra(articulosRepositorio.getLista());
 		cliente.hacerCompra();
 		cliente.hacerCola(cola);

@@ -3,7 +3,6 @@
     <fullyQualifiedTypeName name="teoriainterfazfuncional00.ActionDefault02"/>
     <fullyQualifiedTypeName name="teoriainterfazfuncional00.ACtionFunctionalPArametrized06"/>
     <fullyQualifiedTypeName name="ejercicio04.Ejercicio01"/>
-    <fullyQualifiedTypeName name="java.util.Random"/>
     <fullyQualifiedTypeName name="java.lang.System"/>
     <fullyQualifiedTypeName name="ejercicio04.Ejercicio02"/>
     <fullyQualifiedTypeName name="java.util.HashSet"/>
@@ -29,4 +28,18 @@
     <fullyQualifiedTypeName name="java.lang.Runnable"/>
     <fullyQualifiedTypeName name="java.util.concurrent.Executors"/>
     <fullyQualifiedTypeName name="modelo.ArticulosOM"/>
+    <fullyQualifiedTypeName name="objectMother.ArticulosOM"/>
+    <fullyQualifiedTypeName name="repositorios.ArticulosRepositorio"/>
+    <fullyQualifiedTypeName name="modelo.Cola"/>
+    <fullyQualifiedTypeName name="modelo.Cajere"/>
+    <fullyQualifiedTypeName name="modelo.Cliente"/>
+    <fullyQualifiedTypeName name="java.util.Random"/>
+    <fullyQualifiedTypeName name="java.util.HashMap"/>
+    <fullyQualifiedTypeName name="objectMother.ListaCompraOM"/>
+    <fullyQualifiedTypeName name="objectMother.ArticuloEnStockOM"/>
+    <fullyQualifiedTypeName name="objectMother.ClienteListaCompra"/>
+    <fullyQualifiedTypeName name="java.util.stream.Stream"/>
+    <fullyQualifiedTypeName name="java.util.stream.IntStream"/>
+    <fullyQualifiedTypeName name="modelo.Articulo"/>
+    <fullyQualifiedTypeName name="modelo.Cart"/>
 </qualifiedTypeNameHistroy>

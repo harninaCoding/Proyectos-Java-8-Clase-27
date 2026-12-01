@@ -6,6 +6,10 @@ import java.util.Map;
 public class Cart {
 	private final Map<Articulo, Integer> cesta;
 
+	public Map<Articulo, Integer> getCesta() {
+		return cesta;
+	}
+
 	public Cart() {
 		super();
 		cesta = new HashMap<>();
