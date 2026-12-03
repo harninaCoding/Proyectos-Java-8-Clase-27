@@ -23,9 +23,7 @@
     <fullyQualifiedTypeName name="groupingby07.PersonaTest.ConversorDos"/>
     <fullyQualifiedTypeName name="groupingby07.Persona"/>
     <fullyQualifiedTypeName name="java.lang.Override"/>
-    <fullyQualifiedTypeName name="java.lang.Thread"/>
     <fullyQualifiedTypeName name="ejercicio04.Fuente"/>
-    <fullyQualifiedTypeName name="java.lang.Runnable"/>
     <fullyQualifiedTypeName name="java.util.concurrent.Executors"/>
     <fullyQualifiedTypeName name="modelo.ArticulosOM"/>
     <fullyQualifiedTypeName name="objectMother.ArticulosOM"/>
@@ -42,4 +40,8 @@
     <fullyQualifiedTypeName name="java.util.stream.IntStream"/>
     <fullyQualifiedTypeName name="modelo.Articulo"/>
     <fullyQualifiedTypeName name="modelo.Cart"/>
+    <fullyQualifiedTypeName name="java.lang.Runnable"/>
+    <fullyQualifiedTypeName name="java.util.concurrent.Callable"/>
+    <fullyQualifiedTypeName name="java.lang.Thread"/>
+    <fullyQualifiedTypeName name="modelo.Waster"/>
 </qualifiedTypeNameHistroy>
